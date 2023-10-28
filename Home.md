@@ -1,4 +1,4 @@
-GitHub support many extras in Markdown that help you reference and link to people. If you ever wwant to direct to a comment at someone, you can prefix their name with an @ symboy: Hey [https://github.com/MinhTan77/CSE454](https://github.com/MinhTan77/CSE454) — love your sweater!
+GitHub support many extras in Markdown that help you reference and link to people. If you ever wwant to direct to a comment at someone, you can prefix their name with an @ symboy: Hey @ — love your sweater!
 But i have to admit, tasks lists are my favorite:
 
    ![123](https://github.com/MinhTan77/CSE454/assets/92872821/77b0fdd6-e479-478f-b1ec-9e64b6dd8306)
