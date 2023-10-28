@@ -2,6 +2,7 @@ GitHub support many extras in Markdown that help you reference and link to peopl
 But i have to admit, tasks lists are my favorite:
 
    ☑ This is a complete item
+
    ☐ This is a imcomplete item 
  
 When you include a task list in the first comment of an Issue, you will see a help ful progess bar in your list of issue. It works in Pull Requests, too!
